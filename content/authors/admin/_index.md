@@ -122,9 +122,13 @@ conferences:
     type: Poster presentation
 
 manuscripts:
-  - title: 'Peripersonal space, interpersonal space, and reachability: Are they different, or is it just a matter of scale?'
+  - title: 'The space(s) around us: Towards a unification of the multiple representations of space around the human body.'
+    authors:
+      - Aolong Xu
+      - Jonas De Bruyne
+      - Durk Talsma
     status: In preparation
-  - title: 'Tool-use-related plasticity of peripersonal space around the hand in immersive virtual reality.'
+  - title: 'Interpreting tool-related changes in peripersonal space in virtual reality.'
     status: In preparation
   - title: 'Foot motor preparation: An ERP-based investigation.'
     status: In preparation
