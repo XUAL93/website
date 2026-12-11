@@ -7,7 +7,7 @@ authors:
   - Durk Talsma
 date: "2026-12-11"
 publishDate: "2026-12-11T00:00:00Z"
-publication: '*Multisensory Research*, advance online publication, 1–26'
+publication: '*Multisensory Research*, 1–26'
 publication_types: ['article-journal']
 publication_status: Published
 weight: 9
